@@ -2,6 +2,7 @@ package Esercizio;
 
 public class ContoBancario {
 
+		public String nome;
 		public double saldo;
 		public double importo;
 		public double tasso;
